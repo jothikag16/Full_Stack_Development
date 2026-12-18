@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semantic HTML5 Page Example | Accessible Web Template</title>
+  <meta name="description" content="A semantic, accessible HTML5 page template using header, nav, main, article, section, aside and footer with ARIA labels, built to pass W3C validation.">
+  <meta name="author" content="Your Name">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Semantic HTML5 Page Example">
+  <meta property="og:description" content="An accessible, SEO-friendly semantic HTML5 page template.">
+  <meta property="og:type" content="website">
+  
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>My Semantic Website</h1>
+    <p>Building accessible, SEO-friendly web pages</p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#guidelines">Guidelines</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <article aria-labelledby="article-title">
+      <h2 id="article-title">Why Semantic HTML Matters</h2>
+      <p>
+        <time datetime="2026-12-18">December 18, 2026</time> &middot; Written by Your Name
+      </p>
+
+      <section id="home" aria-labelledby="intro-heading">
+        <h3 id="intro-heading">Introduction</h3>
+        <p>
+          Semantic HTML uses elements that describe their meaning to both the
+          browser and the developer. This improves accessibility, search engine
+          optimization and long-term maintainability.
+        </p>
+      </section>
+
+      <section id="features" aria-labelledby="features-heading">
+        <h3 id="features-heading">Key Benefits</h3>
+        <ul>
+          <li>Better accessibility for screen reader users</li>
+          <li>Improved search engine understanding of your content</li>
+          <li>Cleaner, more maintainable code</li>
+          <li>Consistent behavior across browsers and devices</li>
+        </ul>
+      </section>
+
+      <section id="guidelines" aria-labelledby="guidelines-heading">
+        <h3 id="guidelines-heading">Best Practices</h3>
+        <ol>
+          <li>Use one <code>h1</code> per page and keep heading levels in order.</li>
+          <li>Label landmarks when a page has more than one of the same type.</li>
+          <li>Provide text alternatives for images.</li>
+          <li>Make sure every form control has a label.</li>
+        </ol>
+      </section>
+    </article>
+
+    <aside aria-label="Related content and search">
+      <section aria-labelledby="search-heading">
+        <h2 id="search-heading">Search</h2>
+        <form action="#" role="search" aria-label="Site search">
+          <label for="site-search">Search this site</label>
+          <input type="search" id="site-search" name="q" placeholder="Type a keyword">
+          <button type="submit">Search</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="links-heading">
+        <h2 id="links-heading">Useful Links</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML Docs</a></li>
+          <li><a href="https://validator.w3.org/">W3C Validator</a></li>
+          <li><a href="https://www.w3.org/WAI/ARIA/apg/">ARIA Authoring Practices</a></li>
+        </ul>
+      </section>
+    </aside>
+
+  </main>
+
+  <footer>
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <address>
+        Email: <a href="mailto:hello@example.com">hello@example.com</a>
+      </address>
+    </section>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="#home">Back to top</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#guidelines">Guidelines</a></li>
+      </ul>
+    </nav>
+    <p><small>&copy; 2026 My Semantic Website. All rights reserved.</small></p>
+  </footer>
+
+</body>
+</html>
